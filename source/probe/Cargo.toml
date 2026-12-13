@@ -1,0 +1,9 @@
+[package]
+name = "sunkeys-probe"
+version = "0.1.0"
+edition = "2021"
+description = "xev-like tool for the Sun Type 7 left-hand keys on Windows (via USBPcap)"
+license = "MIT"
+
+[dependencies]
+sunkeys-core = { path = "../core" }

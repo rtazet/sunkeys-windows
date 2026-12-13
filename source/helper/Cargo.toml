@@ -1,0 +1,18 @@
+[package]
+name = "sunkeys-helper"
+version = "0.1.0"
+edition = "2021"
+description = "Per-user helper: turns Sun left-hand key events from the SunKeys service into key presses"
+license = "MIT"
+
+[dependencies]
+sunkeys-core = { path = "../core" }
+windows-sys = { version = "0.59", features = [
+    "Win32_Foundation",
+    "Win32_Security",
+    "Win32_Storage_FileSystem",
+    "Win32_System_IO",
+    "Win32_System_RemoteDesktop",
+    "Win32_System_Threading",
+    "Win32_UI_Input_KeyboardAndMouse",
+] }
