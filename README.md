@@ -31,6 +31,7 @@ and left-hand keys are two separate parts. For Windows layouts see
 | [source/](source/) | The source code (Rust, about 2500 lines including tests and scripts). |
 | [source/README.md](source/README.md) | What each file is for, how to build. |
 | [source/SECURITY_REVIEW.md](source/SECURITY_REVIEW.md) | Notes for information-security staff and administrators who review the code. |
+| [dev/](dev/) | The author's build and test environment: build script, test-VM helper, manual test checklist ([dev/README.md](dev/README.md)). |
 
 The release (Releases page) contains the ready-to-install package: four `.exe` files, `install.ps1`, `uninstall.ps1`,
 the deployment guide and `SHA256SUMS.txt`.
